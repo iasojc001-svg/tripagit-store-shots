@@ -27,8 +27,8 @@ jobs:
       - name: 빌드 받기 · 시뮬레이터 켜기
         env: { EXPO_TOKEN: "${{ secrets.EXPO_TOKEN }}" }
         run: |
-          # 빌드는 번호로 받는다(앱 프로젝트 폴더가 없어 eas-cli 대신 Expo API) — store-shots 아이폰 시뮬레이터 1.2.0, 11-10
-          BUILD_ID=c4aa35f1-75a9-4228-ac2f-9ae6dfeda5bf
+          # 빌드는 번호로 받는다(앱 프로젝트 폴더가 없어 eas-cli 대신 Expo API) — store-shots 아이폰 시뮬레이터 1.3.0 (4e483bdf9), 11-30
+          BUILD_ID=07cfaf05-0759-428e-b831-a88e9c2fab80
           curl -fsS https://api.expo.dev/graphql -H "Authorization: Bearer $EXPO_TOKEN" -H "Content-Type: application/json" -d "{\"query\":\"{ builds { byId(buildId: \\\"$BUILD_ID\\\") { id appVersion gitCommitHash artifacts { applicationArchiveUrl } } } }\"}" > /tmp/b.json
           node -e 'const j=require("/tmp/b.json");const b=j.data.builds.byId;console.log(b.id,b.appVersion,b.gitCommitHash);require("fs").writeFileSync("/tmp/url",b.artifacts.applicationArchiveUrl)'
           curl -fsSL -o /tmp/app.tar.gz "$(cat /tmp/url)"

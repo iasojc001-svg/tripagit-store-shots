@@ -1,0 +1,22 @@
+# 11-30 시안 221 1장: 도쿄 3일차(센소지 → 스카이트리 → 우에노 → 아메요코) — 2일차는 시부야에 핀이 몰려 겹침(대표)
+appId: com.tripagit.app
+---
+- launchApp
+- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days", timeout: 40000 }
+- tapOn: { text: "닫기|Close", optional: true }
+- tapOn: "도쿄 4박5일|Tokyo, 5 days"
+- extendedWaitUntil: { visible: "나리타 공항 출발|호텔 체크아웃", timeout: 30000 }
+- waitForAnimationToEnd: { timeout: 6000 }
+# 가: 센소지를 가운데로 → 3일차만
+- scrollUntilVisible: { element: { text: "센소지" }, direction: UP, timeout: 20000, centerElement: true }
+- waitForAnimationToEnd: { timeout: 6000 }
+- takeScreenshot: raw-44-day3-list
+- tapOn: { text: "3일차만", optional: true }
+- waitForAnimationToEnd: { timeout: 8000 }
+- takeScreenshot: raw-45-day3-map
+# 나: 3일차 머리를 눌러 본다(머리가 그날로 붙는지)
+- tapOn: { text: "3일차 · .*", optional: true }
+- waitForAnimationToEnd: { timeout: 6000 }
+- tapOn: { text: "3일차만", optional: true }
+- waitForAnimationToEnd: { timeout: 8000 }
+- takeScreenshot: raw-46-day3-map-b
