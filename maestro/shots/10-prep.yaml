@@ -7,7 +7,7 @@ appId: com.tripagit.app
 - tapOn: "도쿄 4박5일|Tokyo, 5 days"
 - extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out", timeout: 30000 }
 - tapOn: "준비|Prep"
-- extendedWaitUntil: { visible: "준비물|Packing", timeout: 20000 }
+- extendedWaitUntil: { visible: "준비물.*|Packing.*", timeout: 20000 }
 - waitForAnimationToEnd: { timeout: 6000 }
 - takeScreenshot: raw-61-prep
 - scroll
