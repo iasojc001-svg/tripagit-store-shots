@@ -1,0 +1,29 @@
+# 11-30 시안 221 7장: 도쿄 여행 준비 탭(준비물) → 현지 정보의 일본어 회화 → 식당 · 카페 → "한국어 메뉴 있어요?" 펼침
+appId: com.tripagit.app
+---
+- launchApp
+- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days", timeout: 40000 }
+- tapOn: { text: "닫기|Close", optional: true }
+- tapOn: "도쿄 4박5일|Tokyo, 5 days"
+- extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out", timeout: 30000 }
+- tapOn: "준비|Prep"
+- extendedWaitUntil: { visible: "준비물|Packing", timeout: 20000 }
+- waitForAnimationToEnd: { timeout: 6000 }
+- takeScreenshot: raw-61-prep
+- scroll
+- waitForAnimationToEnd: { timeout: 3000 }
+- takeScreenshot: raw-62-prep-2
+- tapOn: "현지 정보|Local info"
+- waitForAnimationToEnd: { timeout: 6000 }
+- scrollUntilVisible: { element: { text: "일본어 여행 회화 100문장|100 Japanese travel phrases" }, direction: DOWN, timeout: 20000 }
+- tapOn: "일본어 여행 회화 100문장|100 Japanese travel phrases"
+- extendedWaitUntil: { visible: "식당 · 카페|.*Restaurant.*", timeout: 20000 }
+- waitForAnimationToEnd: { timeout: 4000 }
+- takeScreenshot: raw-63-phrase-home
+- tapOn: "식당 · 카페|.*Restaurant.*"
+- extendedWaitUntil: { visible: "한국어 메뉴 있어요\\?|.*menu in Korean.*", timeout: 20000 }
+- waitForAnimationToEnd: { timeout: 4000 }
+- takeScreenshot: raw-64-phrase-food
+- tapOn: "한국어 메뉴 있어요\\?|.*menu in Korean.*"
+- waitForAnimationToEnd: { timeout: 4000 }
+- takeScreenshot: raw-65-phrase-open
