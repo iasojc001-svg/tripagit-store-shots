@@ -3,32 +3,32 @@
 appId: com.tripagit.app
 ---
 - launchApp
-- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日", timeout: 40000 }
-- tapOn: { text: "닫기|Close|閉じる", optional: true }
+- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日|東京 5天4夜", timeout: 40000 }
+- tapOn: { text: "닫기|Close|閉じる|關閉", optional: true }
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: raw-01-home
-- tapOn: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日"
-- extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out|成田空港 出発|ホテル チェックアウト", timeout: 30000 }
+- tapOn: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日|東京 5天4夜"
+- extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out|成田空港 出発|ホテル チェックアウト|成田機場出發|飯店退房", timeout: 30000 }
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-02-sched-map
-- tapOn: { text: "3일차.*|Day 3.*|3日目.*", optional: true }
+- tapOn: { text: "3일차.*|Day 3.*|3日目.*|第 3 天.*", optional: true }
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: raw-03-sched-day3
-- tapOn: { text: "2일차.*|Day 2.*|2日目.*", optional: true }
+- tapOn: { text: "2일차.*|Day 2.*|2日目.*|第 2 天.*", optional: true }
 - waitForAnimationToEnd: { timeout: 6000 }
 - takeScreenshot: raw-02b-sched-map
 # 목록 시트를 위로 끌어 일정(메모 · 거리)을 많이 보이게
-- swipe: { from: { label: "끌어서 지도 크기 조절|Drag to resize the map|ドラッグで地図の大きさを変更" }, direction: UP, duration: 900 }
+- swipe: { from: { label: "끌어서 지도 크기 조절|Drag to resize the map|ドラッグで地図の大きさを変更|拖曳調整地圖大小" }, direction: UP, duration: 900 }
 - waitForAnimationToEnd: { timeout: 3000 }
 - takeScreenshot: raw-04-sched-list
-- tapOn: "예약|Bookings|予約"
+- tapOn: "예약|Bookings|予約|預訂"
 - waitForAnimationToEnd: { timeout: 6000 }
 - takeScreenshot: raw-05-book
 - scroll
 - waitForAnimationToEnd: { timeout: 3000 }
 - takeScreenshot: raw-06-book-2
 - tapOn: "지출|Expenses|支出"
-- extendedWaitUntil: { visible: ".*받을 돈.*|.*보낼 돈.*|정산 보기|.*owes you.*|You owe.*|See settlement|.*受け取る.*|.*送る.*|精算を見る", timeout: 20000 }
+- extendedWaitUntil: { visible: ".*받을 돈.*|.*보낼 돈.*|정산 보기|.*owes you.*|You owe.*|See settlement|.*受け取る.*|.*送る.*|精算を見る|.*應收.*|向.*收.*|.*應付.*|查看結算", timeout: 20000 }
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: raw-07-expense
 - scroll

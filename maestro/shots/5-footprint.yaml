@@ -1,8 +1,8 @@
 appId: com.tripagit.app
 ---
 - launchApp
-- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日", timeout: 40000 }
-- tapOn: { text: "닫기|Close|閉じる", optional: true }
+- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日|東京 5天4夜", timeout: 40000 }
+- tapOn: { text: "닫기|Close|閉じる|關閉", optional: true }
 - tapOn: "발자취|Footprints"
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-21-footprint
@@ -15,7 +15,7 @@ appId: com.tripagit.app
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-24-fp-card
 - launchApp
-- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日", timeout: 40000 }
+- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日|東京 5天4夜", timeout: 40000 }
 - tapOn: "발자취|Footprints"
 - waitForAnimationToEnd: { timeout: 5000 }
 - tapOn: "지구본을 전체 화면으로|Open the globe full screen"
