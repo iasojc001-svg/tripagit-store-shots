@@ -10,9 +10,9 @@ appId: com.tripagit.app
     optional: true
 # 첫 권한 안내(시안 104) — 늦게 뜨므로 기다렸다 누른다
 - extendedWaitUntil:
-    visible: "확인|OK"
+    visible: "확인|OK|確定|好"
     timeout: 45000
-- tapOn: "확인|OK"
+- tapOn: "확인|OK|確定|好"
 - extendedWaitUntil:
     visible:
       id: "shots-email"
