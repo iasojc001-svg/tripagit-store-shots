@@ -17,10 +17,10 @@ appId: com.tripagit.app
 - waitForAnimationToEnd: { timeout: 6000 }
 - scrollUntilVisible: { element: { text: "일본어 여행 회화.*|.*Japanese.*phrases.*" }, direction: DOWN, timeout: 20000 }
 - tapOn: "일본어 여행 회화.*|.*Japanese.*phrases.*"
-- extendedWaitUntil: { visible: "식당 · 카페|.*Restaurant.*", timeout: 20000 }
+- extendedWaitUntil: { visible: "식당 · 카페.*|.*Restaurant.*", timeout: 20000 }
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: raw-63-phrase-home
-- tapOn: "식당 · 카페|.*Restaurant.*"
+- tapOn: "식당 · 카페.*|.*Restaurant.*"
 - extendedWaitUntil: { visible: "한국어 메뉴 있어요\\?|.*menu in Korean.*", timeout: 20000 }
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: raw-64-phrase-food
