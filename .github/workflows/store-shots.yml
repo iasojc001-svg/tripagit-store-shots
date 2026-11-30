@@ -1,5 +1,5 @@
 # App Store 스크린샷 촬영(공개 저장소 — 맥 실행기 무료). 앱 코드는 없다: EAS의 store-shots 시뮬레이터 빌드를 받아 Maestro로 찍고 store-shots-out 브랜치에 올린다.
-# 비밀값: EXPO_TOKEN · SHOTS_EMAIL · SHOTS_PASSWORD. 언어 = LOCALE 파일(ko | en).
+# 비밀값: EXPO_TOKEN · SHOTS_EMAIL · SHOTS_PASSWORD. 언어 = LOCALE 파일(ko | en | ja).
 name: store-shots
 on:
   push:
@@ -37,9 +37,9 @@ jobs:
           UDID=$(xcrun simctl list devices available | grep -m1 -E "iPhone 16 Plus|iPhone 15 Plus|iPhone 15 Pro Max" | grep -oE '[0-9A-F-]{36}')
           echo "UDID=$UDID" >> $GITHUB_ENV
           xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID"
-          # LOCALE 파일(ko | en)로 시뮬레이터 언어를 고른다 — 11-10 영어(미국) 스크린샷
+          # LOCALE 파일(ko | en | ja)로 시뮬레이터 언어를 고른다 — 11-10 영어(미국) 스크린샷
           LC=$(cat "$GITHUB_WORKSPACE/LOCALE" 2>/dev/null || echo ko)
-          if [ "$LC" = en ]; then LANGS=en-US; LOC=en_US; else LANGS=ko-KR; LOC=ko_KR; fi
+          if [ "$LC" = en ]; then LANGS=en-US; LOC=en_US; elif [ "$LC" = ja ]; then LANGS=ja-JP; LOC=ja_JP; else LANGS=ko-KR; LOC=ko_KR; fi
           xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLanguages -array $LANGS
           xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -string $LOC
           xcrun simctl shutdown "$UDID" && xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID"

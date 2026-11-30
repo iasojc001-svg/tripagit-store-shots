@@ -47,16 +47,16 @@ appId: com.tripagit.app
 - tapOn:
     id: "shots-submit"
 - extendedWaitUntil:
-    visible: "내 여행|My trips"
+    visible: "내 여행|My trips|マイ旅行"
     timeout: 30000
 # 안드로이드의 비밀번호 저장 창이 화면을 덮는다 — 저장하지 않는다
 - extendedWaitUntil:
-    visible: "Not now|나중에"
+    visible: "Not now|나중에|今はしない|あとで"
     timeout: 8000
     optional: true
 - tapOn:
-    text: "Not now|나중에"
+    text: "Not now|나중에|今はしない|あとで"
     optional: true
 - extendedWaitUntil:
-    visible: "새 여행|New trip"
+    visible: "새 여행|New trip|新しい旅.*"
     timeout: 30000

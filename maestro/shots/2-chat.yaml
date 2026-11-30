@@ -1,12 +1,12 @@
 appId: com.tripagit.app
 ---
 - launchApp
-- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days", timeout: 40000 }
-- tapOn: { text: "닫기|Close", optional: true }
-- tapOn: "도쿄 4박5일|Tokyo, 5 days"
-- extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out", timeout: 30000 }
-- tapOn: { text: "대화.*|Chat.*" }
-- extendedWaitUntil: { visible: ".*에키벤.*|.*Ekiben.*", timeout: 20000 }
-- tapOn: { text: "닫기|Close", optional: true }
+- extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日", timeout: 40000 }
+- tapOn: { text: "닫기|Close|閉じる", optional: true }
+- tapOn: "도쿄 4박5일|Tokyo, 5 days|東京 4泊5日"
+- extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out|成田空港 出発|ホテル チェックアウト", timeout: 30000 }
+- tapOn: { text: "대화.*|Chat.*|トーク.*" }
+- extendedWaitUntil: { visible: ".*에키벤.*|.*Ekiben.*|.*駅弁.*", timeout: 20000 }
+- tapOn: { text: "닫기|Close|閉じる", optional: true }
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: raw-09-chat
