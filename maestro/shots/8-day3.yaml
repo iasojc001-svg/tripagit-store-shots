@@ -6,23 +6,23 @@ appId: com.tripagit.app
 - extendedWaitUntil: { visible: "도쿄 4박5일|Tokyo, 5 days", timeout: 40000 }
 - tapOn: { text: "닫기|Close", optional: true }
 - tapOn: "도쿄 4박5일|Tokyo, 5 days"
-- extendedWaitUntil: { visible: "나리타 공항 출발|호텔 체크아웃", timeout: 30000 }
+- extendedWaitUntil: { visible: "나리타 공항 출발|Depart from Narita|호텔 체크아웃|Hotel check-out", timeout: 30000 }
 - waitForAnimationToEnd: { timeout: 6000 }
 # 가: 아메요코를 가운데로
-- scrollUntilVisible: { element: { text: "아메요코 시장" }, direction: UP, timeout: 20000, centerElement: true }
+- scrollUntilVisible: { element: { text: "아메요코 시장|Ameyoko Market" }, direction: UP, timeout: 20000, centerElement: true }
 - waitForAnimationToEnd: { timeout: 6000 }
-- tapOn: { text: "3일차만", optional: true }
+- tapOn: { text: "3일차만|Day 3 only", optional: true }
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-47-day3-a
 # 나: 센소지를 가운데로 둔 뒤 목록을 조금씩 올린다
-- scrollUntilVisible: { element: { text: "센소지" }, direction: UP, timeout: 20000, centerElement: true }
+- scrollUntilVisible: { element: { text: "센소지|Senso-ji" }, direction: UP, timeout: 20000, centerElement: true }
 - swipe: { start: "50%, 78%", end: "50%, 66%", duration: 800 }
 - waitForAnimationToEnd: { timeout: 6000 }
-- tapOn: { text: "3일차만", optional: true }
+- tapOn: { text: "3일차만|Day 3 only", optional: true }
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-48-day3-b
 - swipe: { start: "50%, 78%", end: "50%, 70%", duration: 800 }
 - waitForAnimationToEnd: { timeout: 6000 }
-- tapOn: { text: "3일차만", optional: true }
+- tapOn: { text: "3일차만|Day 3 only", optional: true }
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-49-day3-c

@@ -5,11 +5,11 @@ appId: com.tripagit.app
 - extendedWaitUntil: { visible: "내 여행|My trips", timeout: 40000 }
 - tapOn: { text: "닫기|Close", optional: true }
 - waitForAnimationToEnd: { timeout: 4000 }
-- scrollUntilVisible: { element: { text: "후쿠오카 2박3일.*" }, direction: DOWN, timeout: 15000, optional: true }
-- tapOn: { text: "후쿠오카 2박3일.*", index: 0 }
-- extendedWaitUntil: { visible: "같이 가는 사람에게 보내기.*", timeout: 30000 }
+- scrollUntilVisible: { element: { text: "후쿠오카 2박3일.*|Fukuoka, 3 days.*" }, direction: DOWN, timeout: 15000, optional: true }
+- tapOn: { text: "후쿠오카 2박3일.*|Fukuoka, 3 days.*", index: 0 }
+- extendedWaitUntil: { visible: "같이 가는 사람에게 보내기.*|Send to the people coming with you.*", timeout: 30000 }
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-55-nudge
-- tapOn: "같이 가는 사람에게 보내기.*"
+- tapOn: "같이 가는 사람에게 보내기.*|Send to the people coming with you.*"
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-56-people
