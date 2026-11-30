@@ -26,3 +26,14 @@ appId: com.tripagit.app
 - tapOn: { text: "3일차만|Day 3 only|3日目だけ|只有第 3 天", optional: true }
 - waitForAnimationToEnd: { timeout: 8000 }
 - takeScreenshot: raw-49-day3-c
+# 11-30 zh-tw: Chinese list sits lower — scroll a bit more so Day 3 is pinned at the top
+- swipe: { start: "50%, 78%", end: "50%, 64%", duration: 800 }
+- waitForAnimationToEnd: { timeout: 6000 }
+- tapOn: { text: "3일차만|Day 3 only|3日目だけ|只有第 3 天", optional: true }
+- waitForAnimationToEnd: { timeout: 8000 }
+- takeScreenshot: raw-50-day3-d
+- swipe: { start: "50%, 78%", end: "50%, 68%", duration: 800 }
+- waitForAnimationToEnd: { timeout: 6000 }
+- tapOn: { text: "3일차만|Day 3 only|3日目だけ|只有第 3 天", optional: true }
+- waitForAnimationToEnd: { timeout: 8000 }
+- takeScreenshot: raw-51-day3-e
