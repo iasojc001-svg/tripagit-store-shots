@@ -1,0 +1,150 @@
+22:23:10.824 [ INFO] maestro.cli.report.TestDebugReporter.logSystemInfo: Debug output path: /Users/runner/.maestro/tests/2026-11-30_222309
+22:23:10.924 [ INFO] MAESTRO.logSystemInfo: ---- System Info ----
+22:23:10.925 [ INFO] MAESTRO.logSystemInfo: Maestro Version: 2.13.0
+22:23:10.928 [ INFO] MAESTRO.logSystemInfo: CI: github
+22:23:10.929 [ INFO] MAESTRO.logSystemInfo: OS Name: Mac OS X
+22:23:10.929 [ INFO] MAESTRO.logSystemInfo: OS Version: 15.8.2
+22:23:10.930 [ INFO] MAESTRO.logSystemInfo: Architecture: aarch64
+22:23:10.975 [ INFO] MAESTRO.logSystemInfo: Java Version: 17
+22:23:11.614 [ INFO] MAESTRO.logSystemInfo: Xcode Version: 16.4
+22:23:11.659 [ INFO] MAESTRO.logSystemInfo: Flutter Version: Undefined
+22:23:11.705 [ INFO] MAESTRO.logSystemInfo: Flutter Channel: Undefined
+22:23:11.707 [ INFO] MAESTRO.logSystemInfo: ---------------------
+22:23:26.046 [TRACE] ios.xctest.XCTestIOSDevice.open: Opening a connection
+22:23:26.049 [TRACE] xcuitest.XCTestDriverClient.restartXCTestRunner: Restarting XCTest Runner (uninstalling, installing and starting)
+22:23:26.050 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:26.419 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Done] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:26.420 [TRACE] xcuitest.installer.LocalXCTestInstaller.uninstall$lambda$0$killXCTestRunnerProcess: Will attempt to stop all alive XCTest Runner processes before uninstalling
+22:23:28.837 [TRACE] xcuitest.installer.LocalXCTestInstaller.uninstall$lambda$0$killXCTestRunnerProcess: Killing XCTest Runner process with the `kill` command
+22:23:28.922 [TRACE] xcuitest.installer.LocalXCTestInstaller.uninstall$lambda$0$killXCTestRunnerProcess: All XCTest Runner processes were stopped
+22:23:29.184 [TRACE] xcuitest.installer.LocalXCTestInstaller.uninstall$lambda$0: Uninstalling XCTest Runner from device 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:29.184 [TRACE] xcuitest.XCTestDriverClient.restartXCTestRunner: XCTest Runner uninstalled, will install and start it
+22:23:29.936 [ INFO] xcuitest.installer.LocalXCTestInstaller.start$lambda$3: start()
+22:23:29.937 [ INFO] xcuitest.installer.LocalXCTestInstaller.start$lambda$3: [Start] Install XCUITest runner on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:29.937 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:30.064 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:30.068 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Start] Writing build products
+22:23:30.474 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Done] Writing build products
+22:23:30.474 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Start] Writing maestro-driver-iosUITests-Runner app
+22:23:31.721 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Done] Writing maestro-driver-iosUITests-Runner app
+22:23:31.722 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Start] Writing maestro-driver-ios app
+22:23:31.764 [ INFO] xcuitest.installer.IOSBuildProductsExtractor.extract: [Done] Writing maestro-driver-ios app
+22:23:31.767 [ INFO] xcuitest.installer.LocalXCTestInstaller.startXCTestRunner: Installing driver with xcodebuild
+22:23:31.773 [ INFO] xcuitest.installer.LocalXCTestInstaller.startXCTestRunner: [Start] Running XcUITest with `xcodebuild test-without-building` with 22087 and config: IOSDriverConfig(prebuiltRunner=false, sourceDirectory=driver-iPhoneSimulator, context=CLI, snapshotKeyHonorModalViews=null)
+22:23:31.778 [ INFO] util.CommandLineUtils.runCommand: Running command line operation: [xcodebuild, test-without-building, -xctestrun, /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/78191A4E-2972-4330-B231-2B3A23EF11C616858179245905795429/maestro-driver-ios-config.xctestrun, -destination, id=78191A4E-2972-4330-B231-2B3A23EF11C6, -derivedDataPath, /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/maestro_xctestrunner_xcodebuild_output4439861605779894154] with {TEST_RUNNER_PORT=22087}
+22:23:31.789 [ INFO] xcuitest.installer.LocalXCTestInstaller.startXCTestRunner: [Done] Running XcUITest with `xcodebuild test-without-building`
+22:23:31.790 [ INFO] xcuitest.installer.LocalXCTestInstaller.start$lambda$3: [Done] Install XCUITest runner on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:31.791 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:31.793 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:32.296 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:32.298 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:32.846 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:32.849 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:33.444 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:33.446 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:34.009 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:34.011 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:34.573 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:34.577 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:35.206 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:35.210 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:35.871 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:35.883 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:36.402 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:36.403 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:36.907 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:36.909 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:37.570 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:37.583 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:38.174 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:38.176 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:38.796 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:38.798 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:39.436 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:39.438 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:40.087 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:40.092 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:40.608 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:40.611 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:41.186 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:41.190 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:41.841 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:41.853 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:42.383 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:42.385 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:43.081 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:43.120 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:43.712 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:43.716 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:44.338 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:44.339 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:44.991 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:44.995 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:45.606 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:45.610 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:46.174 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:46.176 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:46.824 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:46.826 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:47.456 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:47.457 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:48.111 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:48.115 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:48.747 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:48.749 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:49.374 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:49.380 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:49.894 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:49.910 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:50.465 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:50.471 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:51.118 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:51.120 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:51.690 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:51.693 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:52.197 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:52.200 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:52.848 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:52.850 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:53.363 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:53.366 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:54.012 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:54.023 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:54.626 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:54.631 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:55.232 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:55.235 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:56.014 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:56.024 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:56.668 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:57.125 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:58.443 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:23:58.937 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:23:59.671 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:00.311 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:01.842 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:02.019 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:02.668 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:02.671 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:03.341 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:03.427 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:04.143 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:04.233 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:04.771 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:04.776 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:05.611 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:05.613 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:06.422 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:06.426 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:07.089 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:07.094 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:07.745 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:07.750 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:08.252 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:08.254 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:08.770 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:08.772 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:09.275 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:09.282 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Failed] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6, exception: java.net.ConnectException: Failed to connect to /127.0.0.1:22087
+22:24:09.894 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Start] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
+22:24:09.944 [ INFO] xcuitest.installer.LocalXCTestInstaller.xcTestDriverStatusCheck: [Done] Perform XCUITest driver status check on 78191A4E-2972-4330-B231-2B3A23EF11C6
